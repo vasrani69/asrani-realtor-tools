@@ -1,0 +1,19 @@
+{
+  "name": "asrani-realtor-tools",
+  "owner": {
+    "name": "Vic Asrani",
+    "email": "vasrani@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "har-reverse-prospecting",
+      "source": "./plugins/har-reverse-prospecting",
+      "description": "Weekly reverse-prospecting outreach for HAR.com Matrix MLS: match buyer's agents to your active listings and invite them to show, with per-listing wording approval and send logging.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Vic Asrani",
+        "email": "vasrani@gmail.com"
+      }
+    }
+  ]
+}

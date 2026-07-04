@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "har-reverse-prospecting",
+  "displayName": "HAR Matrix Reverse Prospecting",
+  "version": "1.0.0",
+  "description": "Weekly reverse-prospecting outreach for HAR.com Matrix MLS. Finds agents whose buyer clients match each of your active listings and invites them to show the home through Matrix's own compose page -- after you approve the wording once per listing. Skips agents you've emailed recently (new + monthly-refresh cadence), anyone on your do-not-email list, and any agent with a confirmed ShowingSmart showing. Logs every send to a spreadsheet.",
+  "author": {
+    "name": "Vic Asrani",
+    "email": "vasrani@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "real-estate",
+    "realtor",
+    "mls",
+    "har",
+    "matrix",
+    "reverse-prospecting",
+    "showingsmart",
+    "outreach",
+    "houston"
+  ]
+}

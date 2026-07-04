@@ -1,0 +1,10 @@
+{
+  "agent_name": "Jane Realtor",
+  "agent_first_name": "Jane",
+  "never_email": [
+    { "name": "Jane Realtor", "email": "jane@yourbrokerage.com" },
+    { "name": "Business Partner", "email": "partner@yourbrokerage.com" }
+  ],
+  "activity_log_path": "~/Reverse Prospecting/Reverse Prospecting Activity Log.xlsx",
+  "refresh_days": 28
+}
