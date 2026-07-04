@@ -21,11 +21,11 @@ It's **semi-automated by design**: you log into Matrix yourself, and you approve
 From an interactive `claude` session:
 
 ```
-/plugin marketplace add <marketplace-location>
+/plugin marketplace add vasrani69/asrani-realtor-tools
 /plugin install har-reverse-prospecting@asrani-realtor-tools
 ```
 
-`<marketplace-location>` is wherever this marketplace is hosted — a local folder path, or a git repo once the marketplace owner has published it. (If you received this as a folder, point the first command at the folder that contains `.claude-plugin/marketplace.json`.)
+That installs it straight from GitHub. (If you instead have the plugin as a local folder, point the first command at the folder that contains `.claude-plugin/marketplace.json`.)
 
 ---
 

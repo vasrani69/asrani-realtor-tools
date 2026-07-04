@@ -46,7 +46,7 @@ To list this plugin in your own marketplace, drop the `plugins/har-reverse-prosp
 }
 ```
 
-`source` also accepts a GitHub repo (`{ "source": "github", "repo": "owner/repo" }`) or a git URL if you'd rather host it separately. The bundled `.claude-plugin/marketplace.json` here is a complete, valid example you can copy from.
+`source` also accepts a GitHub repo (`{ "source": "github", "repo": "vasrani69/asrani-realtor-tools" }`) or a git URL if you'd rather host it separately. The bundled `.claude-plugin/marketplace.json` here is a complete, valid example you can copy from.
 
 ## Adding more tools later
 

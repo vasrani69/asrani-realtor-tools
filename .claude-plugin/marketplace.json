@@ -2,7 +2,8 @@
   "name": "asrani-realtor-tools",
   "owner": {
     "name": "Vic Asrani",
-    "email": "vasrani@gmail.com"
+    "email": "vasrani@gmail.com",
+    "url": "https://github.com/vasrani69"
   },
   "plugins": [
     {
